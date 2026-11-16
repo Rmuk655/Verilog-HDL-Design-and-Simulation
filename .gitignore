@@ -1,2 +1,9 @@
 # iverilog output (vvp) from: iverilog -o <name>.out
 *.out
+
+# Local tool and editor state
+.claude/
+.graphify/
+graphify-out/
+.vscode/
+.tools/
