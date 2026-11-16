@@ -7,3 +7,7 @@
 graphify-out/
 .vscode/
 .tools/
+
+# simulation output
+*.vcd
+ALU/alu_tb

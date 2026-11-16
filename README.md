@@ -1,7 +1,5 @@
 # Verilog Practice
 
-[![CI](https://github.com/Rmuk655/Verilog-HDL-Design-and-Simulation/actions/workflows/ci.yml/badge.svg)](https://github.com/Rmuk655/Verilog-HDL-Design-and-Simulation/actions/workflows/ci.yml)
-
 This repository contains **Verilog HDL implementations** of fundamental **digital logic and hardware design components**.  
 
 ---
@@ -57,7 +55,7 @@ Install [Icarus Verilog](https://steveicarus.github.io/iverilog/) (optionally GT
 
 ```bash
 sudo apt install iverilog gtkwave     # Debian / Ubuntu
-./run_tests.sh                        # compile and simulate all 31 testbenches
+./run_tests.sh                        # compile and simulate every testbench
 ./run_tests.sh adder                  # only testbenches whose path contains "adder"
 ```
 
@@ -77,18 +75,6 @@ iverilog -g2012 -o mux mux_4_to_1_tb.v && vvp mux
 - **Verilog HDL**
 - **Icarus Verilog (iverilog)** – Compilation and simulation
 - **GTKWave** – Waveform visualization (if VCD files are generated)
-
----
-
-##  How to Compile & Simulate
-
-Example for a module and its testbench:
-
-```bash
-iverilog -o sim.out module.v module_tb.v
-vvp sim.out
-gtkwave dump.vcd
-```
 
 ---
 
