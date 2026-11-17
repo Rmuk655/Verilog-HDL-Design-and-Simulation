@@ -49,6 +49,12 @@ The repository is organized by topic, with each folder containing Verilog module
 
 ---
 
+## Setup
+
+```bash
+bash setup.sh      # Ubuntu/WSL: installs iverilog and gtkwave, then runs all testbenches via run_tests.sh
+```
+
 ## Run the simulations
 
 Install [Icarus Verilog](https://steveicarus.github.io/iverilog/) (optionally GTKWave for waveforms), then run every testbench:
