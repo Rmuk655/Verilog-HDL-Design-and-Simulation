@@ -1,6 +1,12 @@
-# Verilog Practice
+# Verilog HDL Design and Simulation
 
-This repository contains **Verilog HDL implementations** of fundamental **digital logic and hardware design components**.  
+[![CI](https://github.com/Rmuk655/Verilog-HDL-Design-and-Simulation/actions/workflows/ci.yml/badge.svg)](https://github.com/Rmuk655/Verilog-HDL-Design-and-Simulation/actions/workflows/ci.yml)
+
+Combinational and sequential digital logic in Verilog: adders, subtractors, an ALU, multiplexers, encoders and decoders, flip-flops, shift registers and counters. 31 testbenches drive the designs; `./run_tests.sh` compiles and simulates every one with Icarus Verilog (a compile error, simulation error or timeout fails the run), and CI runs it on every push.
+
+```bash
+sudo apt install iverilog && ./run_tests.sh    # PASS/FAIL per testbench, then a summary
+```
 
 ---
 
