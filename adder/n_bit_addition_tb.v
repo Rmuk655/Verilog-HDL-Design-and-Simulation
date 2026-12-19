@@ -3,7 +3,6 @@
 `define WIDTH 8
 
 module testbench;
-    // parameter WIDTH = 5;
     reg [`WIDTH-1:0] A, B;
     wire [`WIDTH:0] C;
 
